@@ -1,0 +1,4 @@
+*.keras
+*.caffemodel
+*.h5
+*.pth
